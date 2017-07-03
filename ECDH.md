@@ -1,4 +1,21 @@
 # Kotlin Spongy Castle
+余分なのあるかも
+```
+import org.spongycastle.crypto.params.ECPublicKeyParameters
+import org.spongycastle.crypto.params.KeyParameter
+import org.spongycastle.crypto.util.PublicKeyFactory
+
+import org.spongycastle.jce.ECNamedCurveTable
+import org.spongycastle.jce.provider.BouncyCastleProvider
+import org.spongycastle.jce.spec.ECPublicKeySpec
+
+import java.security.KeyFactory
+import java.security.KeyPairGenerator
+import java.security.SecureRandom
+import java.security.spec.ECGenParameterSpec
+
+import javax.crypto.KeyAgreement
+```
 ```
 val provider = BouncyCastleProvider()
 val ecKeyGen = KeyPairGenerator.getInstance("ECDH", provider)
@@ -21,6 +38,13 @@ val secretKey = keyAgree.generateSecret()
 ```
 
 # C# Bouncy Castle
+```
+using Org.BouncyCastle.Crypto;
+using Org.BouncyCastle.Crypto.Generators;
+using Org.BouncyCastle.Crypto.Parameters;
+using Org.BouncyCastle.Security;
+using Org.BouncyCastle.X509;
+```
 ```
 var ecKeyGen = new ECKeyPairGenerator();
 var keyGenParam = new KeyGenerationParameters(new SecureRandom(), 256);
