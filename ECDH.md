@@ -36,5 +36,5 @@ var kotlinPubKey = (ECPublicKeyParameters)PublicKeyFactory.CreateKey(kotlinPubKe
 var keyAgree = AgreementUtilities.GetBasicAgreement("ECDH");
 keyAgree.Init(keyPair.Private);
 var sharedSecret = keyAgree.CalculateAgreement(kotlinPubKey);
-var secretKey = sharedSecret.ToByteArray();
+var secretKey = sharedSecret.ToByteArrayUnsigned();
 ```
