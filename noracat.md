@@ -11,3 +11,26 @@
           - `OnApplicationFocus()`と`OnApplicationPause()`の中身をコメントアウト
 - Animatorと組み合わせるとリップシンクしない
      - `OVRLipSyncContextMorphTarget()`の`Update()`を`LateUpdate()`に変更
+- マイクをいちいち選択しないで済むようにする
+```
+audioSource.loop = true;    // Set the AudioClip to loop
+audioSource.mute = false;
+
+if (Microphone.devices.Length != 0)
+{
+     // コメントアウト
+     //selectedDevice = Microphone.devices[0].ToString();
+
+     //マイクを選択
+     foreach (string device in Microphone.devices)
+     {
+          if (device.StartsWith("CABLE"))
+          {
+               selectedDevice = device;
+               micSelected = true;
+               GetMicCaps();
+               break;
+          }
+     }
+}
+```
