@@ -1,4 +1,4 @@
-# Oculus Lipsync
+# Oculus Lipsync v1.16.0
 - フォーカスが外れてもリップシンクする
      - Unityをバックグラウンドで動かす
           - File>Build Setting>Player Setting>Run In Background
