@@ -1,18 +1,20 @@
 # Oculus Lipsync v1.16.0
 - フォーカスが外れてもリップシンクする
-     - Unityをバックグラウンドで動かす
-          - File>Build Setting>Player Setting>Run In Background
-     - OVRLipSyncMicInput
-          - `Update()`の以下の箇所をコメントアウト
-               ```
-               if (!focused)
-                 StopMicrophone();
-              ```
-          - `OnApplicationFocus()`と`OnApplicationPause()`の中身をコメントアウト
-- Animatorと組み合わせるとリップシンクしない
-     - `OVRLipSyncContextMorphTarget()`の`Update()`を`LateUpdate()`に変更
-- マイクをいちいち選択しないで済むようにする
-```
+     - Unityをバックグラウンドで動かす  
+          File>Build Setting>Player Setting>Run In Background
+     - OVRLipSyncMicInput  
+          `Update()`の以下の箇所をコメントアウト  
+
+          ```C#
+            if (!focused)
+                StopMicrophone();
+          ```
+          `OnApplicationFocus()`と`OnApplicationPause()`の中身をコメントアウト
+- Animatorと組み合わせるとリップシンクしない  
+     `OVRLipSyncContextMorphTarget()`の`Update()`を`LateUpdate()`に変更
+- マイクをいちいち選択しないで済むようにする  
+`OVRLipSyncMicInput`  
+```C#
 audioSource.loop = true;    // Set the AudioClip to loop
 audioSource.mute = false;
 
