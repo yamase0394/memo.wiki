@@ -36,3 +36,5 @@ if (Microphone.devices.Length != 0)
      }
 }
 ```
+# MMD4Mecanim
+ちゃんと人形と一緒にモーションをインポートしないと動かない
