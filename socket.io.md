@@ -1,0 +1,2 @@
+## ブロードキャスト
+io.sockets.emit
