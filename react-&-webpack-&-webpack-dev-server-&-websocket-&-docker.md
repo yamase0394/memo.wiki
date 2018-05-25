@@ -1,0 +1,2 @@
+### docker-composeのポートとdev-serverのポートが一致していないとauto refreshが効かない
+dev-serverが生成したファイルはポートフォワーディングを考慮しないので、クライアンはdev-serverで指定したポートに通信しようとする。外からはdocker-composeで指定したポートにサーバがあると思っているので当然つながらない。  
