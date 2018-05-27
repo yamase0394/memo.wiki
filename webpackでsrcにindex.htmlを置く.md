@@ -1,3 +1,5 @@
+出力先にindex.htmlだけあるのは変だからsrcに置けるようにしたほうが良い...？  
+
 ### html-webpack-plugin  
 htmlをdistに生成 
 
